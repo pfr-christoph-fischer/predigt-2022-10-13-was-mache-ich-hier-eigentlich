@@ -10,9 +10,9 @@ series: Trinitatiszeit 2022
 summary: "Manchmal scheint alles umsonst zu sein. Frustriert bin ich bereit, aufzugeben. Dabei ist doch \"Glaube der Sieg, der die Welt überwunden hat.\" Vielleicht sollte ich mir noch einmal anschauen, was das für mich genau bedeutet."
 source: pfarrplaner
 source_id: "311@www.pfarrplaner.de"
-cover: cover.jpg
+cover: was-mache-ich-hier-eigentlich.jpg
 cover_alt: "Titelbild zur Predigt \"Was mache ich hier eigentlich?\"."
-audio: audio.mp3
+audio: was-mache-ich-hier-eigentlich.mp3
 audio_duration: "8:35"
 legacy_id: 311
 events:
